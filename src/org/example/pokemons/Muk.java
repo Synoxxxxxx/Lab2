@@ -10,12 +10,12 @@ import ru.ifmo.se.pokemon.Type;
 public class Muk extends Pokemon {
     public Muk(String name, int level) {
         super(name, level);
-        setType(new Type[]{Type.NONE, Type.PSYCHIC});
+        setType(Type.POISON);
         setStats(105.0, 105.0, 75.0, 65.0, 100.0, 50.0);
         setMove(new MudSlap(), new Venoshock(), new VenomDrench(), new Sludge());
 
 
 
 
-}
+    }
 }

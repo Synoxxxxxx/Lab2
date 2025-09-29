@@ -9,12 +9,12 @@ public class MudSlap extends SpecialMove{
 
     @Override
     protected void applyOppEffects(Pokemon p){
-        p.addEffect(new Effect().chance(1).stat(Stat.ATTACK, -1).turns(-1));
+        p.addEffect(new Effect().stat(Stat.ACCURACY, -1));
     }
 
     @Override
     protected String describe() {
-        return ("грубо играет с целью, а затем атакует");
+        return ("сбрасывает грязь в лицо цели, понижая точность");
     }
 }
 
